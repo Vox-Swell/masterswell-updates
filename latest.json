@@ -6,8 +6,8 @@
   "platforms": {
     "macos": {
       "url": "https://github.com/Vox-Swell/masterswell-updates/releases/download/v1.0.0/MasterSwell-SwellAudio-1.0.0-macOS-universal.pkg",
-      "size": 15168809,
-      "sha256": "05c86128090cecc7e5a935d1cfeb26717bc1fec6e6412150559436e7d81e3d77",
+      "size": 15185711,
+      "sha256": "953531061a2501cb377708aa102254409e12840dad4e819bd0f4bcd66f4a8b9d",
       "architectures": [
         "arm64",
         "x86_64"
@@ -15,8 +15,8 @@
     },
     "windows": {
       "url": "https://github.com/Vox-Swell/masterswell-updates/releases/download/v1.0.0/MasterSwell-SwellAudio-1.0.0-Windows-x64-Setup.exe",
-      "size": 5512514,
-      "sha256": "93499474e24c5605f992ed6b8f0f106d5d7de05533c9001b591beeb79b9e6aec",
+      "size": 5514407,
+      "sha256": "cb0f81871f9afa0f78dc7e6e04c672664ba49f44b774f3f4c952a55c6cdc573b",
       "architectures": [
         "x86_64"
       ]
